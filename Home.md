@@ -12,6 +12,7 @@ Para resolver esse problema, decidiu-se alterar o trigger entre 0 a 1 e o trigge
 A estrutura dos blocos é a mesma que a do artigo.
 
 Observações da simulação:
+
 -Eixo X (time) micro-segundos; Eixo Y (Amplitude) Valor da métrica que sai do bloco Divide (correlação normalizada);
 -Zona antes dos 5micro é só ruído;
 -Subida rápida até perto de 1: indica que há um padrão tipo WIFI, Acho que existe uma subida porque começa a ter a parte repetitiva.
