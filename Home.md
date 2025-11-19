@@ -19,5 +19,6 @@ Observações da simulação:
 - Depois aparece uma parte quase plano em que essa parte repetitiva está completamente na janela, sendo esta, uma correlação normalizada aproximadamente 1.
 - Existe uma queda porque entra outras partes do frame ou ruído.
 
+<img width="1916" height="1055" alt="Captura_modulo_wifi" src="https://github.com/user-attachments/assets/8655fde0-bf99-48b1-8d1c-41f559f877d5" />
 
 
