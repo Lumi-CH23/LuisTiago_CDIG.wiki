@@ -1,4 +1,4 @@
-Week 3 
+Week 3  semana de 9-11 a 15-11
 
 Durante esta semana foi realizada a primeira simulação da parte do frame detection em que se utilizou o bloco QT GUI TIME SINK após o bloco de divisão para observar o tipo de forma de onda que esperamos da métrica do sincronismo do WIFI. A captura de tela com o formato de onda foi colocado no Git, sendo esta, muito semelhante à figura 2 do artigo.
 
@@ -19,6 +19,5 @@ Observações da simulação:
 - Depois aparece uma parte quase plano em que essa parte repetitiva está completamente na janela, sendo esta, uma correlação normalizada aproximadamente 1.
 - Existe uma queda porque entra outras partes do frame ou ruído.
 
-<img width="1916" height="1055" alt="Captura_modulo_wifi" src="https://github.com/user-attachments/assets/8655fde0-bf99-48b1-8d1c-41f559f877d5" />
 
 
