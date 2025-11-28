@@ -47,4 +47,10 @@ Recebe PDUs do WiFi Parse MAC através de UDP;
 Escreve cabeçalhos PCAP corretos;
 Guarda as tramas no ficheiro wifi.pcap;
 
+Resultados da semana:
+
+
+<img width="625" height="620" alt="image" src="https://github.com/user-attachments/assets/28e26f75-f045-4645-99ee-d5976d057856" />
+
+<img width="1013" height="779" alt="image" src="https://github.com/user-attachments/assets/9eb21727-dc0e-4be7-84f0-953b9bbe61f4" />
 
