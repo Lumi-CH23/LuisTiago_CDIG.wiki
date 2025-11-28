@@ -18,6 +18,7 @@ Observações da simulação:
 -Subida rápida até perto de 1: indica que há um padrão tipo WIFI, Acho que existe uma subida porque começa a ter a parte repetitiva.
 - Depois aparece uma parte quase plano em que essa parte repetitiva está completamente na janela, sendo esta, uma correlação normalizada aproximadamente 1.
 - Existe uma queda porque entra outras partes do frame ou ruído.
+<img width="642" height="315" alt="image" src="https://github.com/user-attachments/assets/427fb9cc-b81e-4ee6-8816-28d31dcdd477" />
 
 
 
