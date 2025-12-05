@@ -3,7 +3,7 @@ Week 5 semana de 24//11 a 28//11
 Nesta semana foi testado um bloco AGC, ou seja, um bloco que mede a força do sinal recebido com um objetivo de ter um ganho adaptativo, perto do valor alvo. Este valor alvo é possível de ser definido nas configurações do bloco no gnu radio. 
 O codigo em python ja esta partilhado no git.
 
-1. Função do AGC no Sistema de Receção Wi-Fi
+  1.Função do AGC no Sistema de Receção Wi-Fi
 
 O Automatic Gain Control (AGC) é um bloco essencial na receção de sinais Wi-Fi, pois ajusta automaticamente o ganho aplicado ao sinal recebido. O objetivo é manter a potência do sinal dentro de um intervalo ideal para que os blocos seguintes do processamento possam operar corretamente.
 
@@ -20,7 +20,7 @@ Sem AGC podem ocorrer erros no decode, falhas no sincronismo e perdas de frames.
 O AGC ajusta o ganho com base na diferença entre a amplitude atual do sinal e uma amplitude alvo, estabilizando rapidamente o nível de potência.
 
 
-2.Com AGC ativado:
+  2.Com AGC ativado:
 
 A amplitude estabiliza rapidamente.
 
@@ -42,7 +42,7 @@ A receção torna-se muito sensível à distância e ao ambiente.
 
 Frames Wi-Fi raramente aparecem no terminal.
 
-3.Conclusão
+  3.Conclusão
 
 A utilização do AGC tornou o sistema mais estável, robusto e capaz de detetar frames Wi-Fi reais de forma consistente. Sem AGC, o desempenho da cadeia Wi-Fi degrada-se significativamente, resultando em perda de pacotes e falhas nos blocos de sincronismo e equalização.
 
